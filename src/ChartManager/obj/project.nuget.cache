@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "Rv59FVElcBk=",
+  "success": true,
+  "projectFilePath": "D:\\工作目录\\chart-manager-mod\\src\\ChartManager\\ChartManager.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\LENOVO\\.nuget\\packages\\microsoft.netframework.referenceassemblies\\1.0.3\\microsoft.netframework.referenceassemblies.1.0.3.nupkg.sha512",
+    "C:\\Users\\LENOVO\\.nuget\\packages\\microsoft.netframework.referenceassemblies.net472\\1.0.3\\microsoft.netframework.referenceassemblies.net472.1.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}

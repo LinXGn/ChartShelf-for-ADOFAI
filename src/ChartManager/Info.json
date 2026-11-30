@@ -1,0 +1,8 @@
+{
+  "Id": "ChartShelf",
+  "DisplayName": "ChartShelf",
+  "Author": "you",
+  "Version": "0.1.0",
+  "AssemblyName": "ChartShelf.dll",
+  "EntryMethod": "ChartManager.Main.Load"
+}

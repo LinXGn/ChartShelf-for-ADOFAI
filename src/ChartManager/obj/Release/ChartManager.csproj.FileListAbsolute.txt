@@ -1,0 +1,9 @@
+D:\工作目录\chart-manager-mod\src\ChartManager\obj\Release\ChartManager.csproj.AssemblyReference.cache
+D:\工作目录\chart-manager-mod\src\ChartManager\obj\Release\ChartManager.GeneratedMSBuildEditorConfig.editorconfig
+D:\工作目录\chart-manager-mod\src\ChartManager\obj\Release\ChartManager.AssemblyInfoInputs.cache
+D:\工作目录\chart-manager-mod\src\ChartManager\obj\Release\ChartManager.AssemblyInfo.cs
+D:\工作目录\chart-manager-mod\src\ChartManager\obj\Release\ChartManager.csproj.CoreCompileInputs.cache
+D:\工作目录\chart-manager-mod\src\ChartManager\bin\Release\ChartShelf.dll
+D:\工作目录\chart-manager-mod\src\ChartManager\bin\Release\ChartShelf.pdb
+D:\工作目录\chart-manager-mod\src\ChartManager\obj\Release\ChartShelf.dll
+D:\工作目录\chart-manager-mod\src\ChartManager\obj\Release\ChartShelf.pdb
